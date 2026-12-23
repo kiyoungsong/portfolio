@@ -57,6 +57,7 @@ function menus(key: string): Item[] {
         ["브레인벤쳐스", () => runOpen("company:bv")],
         ["에어릭스", () => runOpen("company:airlix")],
         ["아이언오토메이션", () => runOpen("company:iron")],
+        ["사이드 프로젝트", () => runOpen("company:side")],
         "-",
         ["자기소개", () => desk.openNote("hello")],
         ["일하는 방식", () => desk.openNote("work")],

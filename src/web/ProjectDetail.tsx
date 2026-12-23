@@ -49,7 +49,7 @@ export function ProjectDetail({ i }: { i: number }) {
     ['역할', p.role.split(' ')[0], p.team],
     ['플랫폼', TAG[p.tag][0].split(' ')[0], PLATFORM[p.tag]],
     ['연도', p.year.slice(0, 4), p.year],
-    ['회사', CO[p.co], p.co === 'bv' ? '현재' : '이전 직장'],
+    ['회사', CO[p.co], p.co === 'bv' ? '현재' : p.co === 'side' ? '개인 작업' : '이전 직장'],
   ];
   const info: [string, string][] = [
     ['개발자', '송기영'], ['회사', CO[p.co]], ['카테고리', TAG[p.tag][0]],

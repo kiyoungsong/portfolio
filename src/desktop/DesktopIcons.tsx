@@ -11,6 +11,7 @@ const ICONS: [spec: string, label: string, icon: JSX.Element][] = [
   ['company:bv', '브레인벤쳐스', <Folder label="BV" />],
   ['company:airlix', '에어릭스', <Folder label="AX" />],
   ['company:iron', '아이언오토메이션', <Folder label="IA" />],
+  ['company:side', '사이드 프로젝트', <Folder label="SP" />],
   [
     'note:hello',
     '자기소개.txt',

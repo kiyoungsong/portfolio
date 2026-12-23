@@ -23,6 +23,10 @@ export const LINKS: Record<string, [label: string, url: string][]> = {
     ["App Store", "https://apps.apple.com/kr/app/ethu/id6749837552"],
   ],
   rebrand: [["brainventur.com", "https://brainventur.com/"]],
+  lancat: [
+    ["GitHub", "https://github.com/kiyoungsong/LanCat"],
+    ["다운로드", "https://github.com/kiyoungsong/LanCat/releases/latest"],
+  ],
 };
 
 export const NO_LINK = "고객사·사내 전용이거나 종료된 서비스라 공개 링크가 없어요";
