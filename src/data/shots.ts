@@ -8,16 +8,28 @@ const files = import.meta.glob<string>("../assets/shots/*/*.webp", {
 });
 
 const LIST: Record<string, [file: string, label: string][]> = {
+  lancat: [
+    ["popover", "연결 상태별 팝오버 애니메이션"],
+    ["menubar", "메뉴바 고양이 아이콘"],
+  ],
   "toonflow-plugin": [
-    ["market", "Adobe Exchange 출시 페이지"],
-    ["main", "플러그인 메인 패널"],
-    ["compare", "원본·번역 비교 패널"],
+    ["auto", "자동 — 감지부터 식자까지 한 번에"],
+    ["detect", "감지 — 말풍선·효과음·배경 글씨 찾기"],
+    ["ocr", "인식 — 글자를 텍스트 레이어로"],
+    ["translate", "번역 — 용어집으로 고유명사 고정"],
+    ["typeset", "식자 — 말풍선에 맞춰 합성"],
   ],
   "toonflow-web": [
     ["web-main", "Toonflow 서비스 메인"],
     ["toonspace-editor", "Toonspace 편집기"],
     ["web-payment", "사용자 웹 결제"],
     ["admin-dashboard", "관리자 대시보드"],
+  ],
+  brandio: [
+    ["main", "서비스 메인 — 웹사이트 ⇄ 브로슈어"],
+    ["products", "상품 선택"],
+    ["toc", "브로슈어 제작 — AI 추천 목차"],
+    ["dashboard", "마이페이지 대시보드"],
   ],
   ecology: [
     ["splash", "스플래시"],

@@ -356,13 +356,13 @@ export function ProjectsSection() {
           ({ p }) => p.co === co && (cat === "all" || p.tag === cat),
         );
         if (!rows.length) return null;
-        const c = CAREERS.find((x) => x.co === co)!;
+        const c = CAREERS.find((x) => x.co === co);
         return (
           <div key={co} className="mt-7 first-of-type:mt-4">
             <h3 className="mb-1 flex items-baseline gap-2 text-[17px] font-extrabold">
               {CO[co]}
               <span className="text-[13px] font-semibold text-ink-3">
-                {c.period} · {rows.length}개
+                {c?.period ?? "개인 작업"} · {rows.length}개
               </span>
             </h3>
             <div className="grid gap-x-8 min-[861px]:grid-cols-2">

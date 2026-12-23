@@ -40,6 +40,7 @@
   --color-t-app: var(--t-app);
   --color-t-plugin: var(--t-plugin);
   --color-t-iot: var(--t-iot);
+  --color-t-mac: var(--t-mac);
 
   /* web mode */
   --color-page: var(--page);
@@ -90,7 +91,7 @@
     --note: #fbfaf6; --note-sel: #ffe9a3; --note-ink: #3a3110;
     --term-bg: #1e1e20; --term-text: #e8e8ea; --term-green: #30d158; --term-blue: #64d2ff;
     --w1: #f7b2c9; --w2: #fbd6a6; --w3: #b9c7ff; --w4: #a9e3f2; --w5: #e7d4ff;
-    --t-web: #007aff; --t-app: #ff9500; --t-plugin: #af52de; --t-iot: #34c759;
+    --t-web: #007aff; --t-app: #ff9500; --t-plugin: #af52de; --t-iot: #34c759; --t-mac: #5856d6;
     --page: #fbfbfd; --card: #fff; --soft: #f2f3f7; --line: rgba(0,0,0,.08);
     --font-ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", system-ui, sans-serif;
     --font-mono: ui-monospace, "SF Mono", Menlo, "JetBrains Mono", monospace;
@@ -107,7 +108,7 @@
       --shadow-i: 0 12px 36px rgba(0,0,0,.45), 0 0 0 .5px rgba(255,255,255,.1);
       --light-off: #4a4a4f; --note: #262624; --note-sel: #6b5a14; --note-ink: #f3e7b8;
       --w1: #5b2a6e; --w2: #8a3d52; --w3: #1f2f6e; --w4: #123f57; --w5: #2a1f4f;
-      --t-web: #0a84ff; --t-app: #ff9f0a; --t-plugin: #bf5af2; --t-iot: #30d158;
+      --t-web: #0a84ff; --t-app: #ff9f0a; --t-plugin: #bf5af2; --t-iot: #30d158; --t-mac: #5e5ce6;
       --page: #111113; --card: #1c1c1f; --soft: #232327; --line: rgba(255,255,255,.08);
       color-scheme: dark;
     }

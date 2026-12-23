@@ -1,13 +1,16 @@
 import type { ArchKey } from "./architectures";
+import lancatIcon from "../assets/icons/lancat.webp";
 
-export type CompanyId = "bv" | "airlix" | "iron";
-export type TagId = "web" | "app" | "plugin" | "iot";
+export type CompanyId = "bv" | "airlix" | "iron" | "side";
+export type TagId = "web" | "app" | "plugin" | "iot" | "mac";
 
 export interface Project {
   id: string;
   name: string;
   /** 아이콘에 들어가는 두 글자 */
   em: string;
+  /** 실제 앱 아이콘 이미지가 있으면 두 글자 대신 사용 */
+  icon?: string;
   co: CompanyId;
   tag: TagId;
   role: string;
@@ -35,12 +38,14 @@ export const CO: Record<CompanyId, string> = {
   bv: "브레인벤쳐스",
   airlix: "에어릭스",
   iron: "아이언오토메이션",
+  side: "사이드 프로젝트",
 };
 export const TAG: Record<TagId, [label: string, colorVar: string]> = {
   web: ["Web", "--t-web"],
   app: ["App", "--t-app"],
   plugin: ["Plugin", "--t-plugin"],
   iot: ["IoT · 현장", "--t-iot"],
+  mac: ["macOS", "--t-mac"],
 };
 
 export const PROJECTS: Project[] = [
@@ -1031,6 +1036,54 @@ export const PROJECTS: Project[] = [
     ],
     shots: ["장비 제어 화면"],
   },
+  /* ───────────────────────── 사이드 프로젝트 ───────────────────────── */
+  {
+    id: "lancat",
+    name: "LanCat",
+    em: "LC",
+    icon: lancatIcon,
+    co: "side",
+    tag: "mac",
+    role: "1인 개발",
+    year: "2026.11",
+    team: "개인 프로젝트",
+    one: "맥북 메뉴바에서 유선랜 상태를 알려주는 고양이 앱",
+    over: [
+      "macOS 메뉴바에는 와이파이 아이콘은 있지만 유선랜(이더넷) 상태는 보이지 않아, 그 자리를 연결 상태에 따라 반응하는 고양이로 채운 메뉴바 앱입니다.",
+      "기획부터 Swift 개발, 자동 배포까지 혼자 만들어 MIT 라이선스 오픈소스로 공개했습니다.",
+    ],
+    did: [
+      [
+        "유선 기준 연결 감지",
+        "와이파이가 켜져 있어도 이더넷만 보고 판단하도록, 링크 상태 감지와 이더넷 경로로만 나가는 인터넷 확인(15초 간격)을 구현했습니다.",
+      ],
+      [
+        "세 가지 상태를 고양이로",
+        "연결됨, 인터넷 없음, 랜선 빠짐을 메뉴바 아이콘과 팝오버 애니메이션으로 구분하고, 상태가 바뀌면 macOS 알림을 보냅니다.",
+      ],
+      [
+        "한눈에 보는 네트워크 정보",
+        "고양이를 누르면 인터페이스, 링크 속도, IP, 게이트웨이, DNS를 팝오버로 보여줍니다.",
+      ],
+      [
+        "내 이미지로 꾸미기",
+        "이미지를 끌어다 놓으면 여백 자르기, 흰 배경 지우기, 메뉴바 크기 맞춤을 자동으로 처리하고, GIF는 메뉴바에서도 움직입니다.",
+      ],
+      [
+        "4개 언어와 자동 릴리스",
+        "한국어, 영어, 일본어, 중국어를 지원하고, 버전 태그를 올리면 GitHub Actions가 유니버설 앱을 빌드해 DMG로 배포합니다.",
+      ],
+    ],
+    stack: [
+      "Swift",
+      "SwiftUI",
+      "AppKit",
+      "Network",
+      "ImageIO",
+      "GitHub Actions",
+    ],
+    shots: [],
+  },
 ];
 
 export const PLATFORM: Record<TagId, string> = {
@@ -1038,6 +1091,7 @@ export const PLATFORM: Record<TagId, string> = {
   app: "iOS · Android",
   plugin: "Photoshop",
   iot: "설비 · IoT",
+  mac: "macOS 메뉴바",
 };
 
 /** 웹 모드 '대표 프로젝트' 카드 문구 */
