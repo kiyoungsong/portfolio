@@ -472,7 +472,7 @@ export const PROJECTS: Project[] = [
     co: "bv",
     tag: "web",
     role: "FE 리드 · 기획",
-    year: "2024",
+    year: "2024.05 — 현재",
     team: "FE 리드",
     one: "AI가 번역한 자막을 영상 타임라인에서 바로 고치는 편집 플랫폼",
     over: [
