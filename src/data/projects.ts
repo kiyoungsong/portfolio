@@ -674,7 +674,7 @@ export const PROJECTS: Project[] = [
     co: "airlix",
     tag: "iot",
     role: "리드 · 풀스택",
-    year: "2021 — 2023",
+    year: "2023.01 — 2023.07",
     team: "프로젝트 리드",
     one: "집진기 설비 이력을 관리하는 서비스 — 점검·수리 계획과 백필터 관리",
     over: [
