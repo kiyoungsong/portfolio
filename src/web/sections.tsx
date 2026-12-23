@@ -200,7 +200,7 @@ export function CareerSection() {
                 ))}
               </div>
 
-              <div className="mt-auto border-t border-black/6 pt-3">
+              <div className="mt-auto pt-4"><div className="border-t border-black/6 pt-3">
                 <div className="mb-2 text-[11.5px] font-bold text-ink-3">
                   이 회사에서 만든 것 · {mine.length}개
                 </div>
@@ -221,7 +221,7 @@ export function CareerSection() {
                     </button>
                   ))}
                 </div>
-              </div>
+              </div></div>
             </div>
           );
         })}

@@ -472,7 +472,7 @@ export const PROJECTS: Project[] = [
     co: "bv",
     tag: "web",
     role: "FE 리드 · 기획",
-    year: "2024",
+    year: "2024.05 — 2025.11",
     team: "FE 리드",
     one: "AI가 번역한 자막을 영상 타임라인에서 바로 고치는 편집 플랫폼",
     over: [
@@ -674,7 +674,7 @@ export const PROJECTS: Project[] = [
     co: "airlix",
     tag: "iot",
     role: "리드 · 풀스택",
-    year: "2021 — 2023",
+    year: "2023.01 — 2023.07",
     team: "프로젝트 리드",
     one: "집진기 설비 이력을 관리하는 서비스 — 점검·수리 계획과 백필터 관리",
     over: [
